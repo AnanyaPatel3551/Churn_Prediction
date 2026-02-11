@@ -1,25 +1,15 @@
 <p align="center">
-  <h1 align="center">📊 Customer Churn Prediction</h1>
-  <h3 align="center">Turning Data into Retention Strategy</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Customer%20Churn%20Prediction&fontSize=35&fontColor=ffffff" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Classification-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Model-Logistic%20Regression-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Recall%20Optimized-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" />
+  <b>Machine Learning Model to Predict and Reduce Customer Churn</b>
 </p>
 
 <p align="center">
-  <b>End-to-end ML pipeline to predict customer churn and enable proactive retention strategies.</b>
-</p>
-
----
-
-<p align="center">
-  <strong>Accuracy:</strong> 0.81 &nbsp;&nbsp;|&nbsp;&nbsp;
-  <strong>Recall (Churn):</strong> 0.56 &nbsp;&nbsp;|&nbsp;&nbsp;
-  <strong>Model Selected:</strong> Logistic Regression
+  <img src="https://img.shields.io/badge/Accuracy-0.81-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Recall-0.56-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Model-Logistic%20Regression-success?style=flat-square" />
 </p>
 
 ---
