@@ -1,7 +1,18 @@
-# 📊 Customer Churn Prediction
-### Turning Data into Retention Strategy
+<p align="center">
+  <h1 align="center">📊 Customer Churn Prediction</h1>
+  <h3 align="center">Turning Data into Retention Strategy</h3>
+</p>
 
-> An end-to-end machine learning project that predicts customer churn and transforms model outputs into actionable business decisions.
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Classification-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Model-Logistic%20Regression-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Recall%20Optimized-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>End-to-end ML pipeline to predict customer churn and enable proactive retention strategies.</b>
+</p>
 
 ---
 
